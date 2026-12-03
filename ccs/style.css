@@ -1,0 +1,83 @@
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 48px 20px;
+            background: linear-gradient(135deg, #eef4ff, #f8fafc);
+            color: #172033;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        main {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            color: #64748b;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(28px, 5vw, 40px);
+        }
+
+        .alertas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 18px;
+        }
+
+        .alerta-card {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            padding: 22px;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 10px 28px rgba(30, 55, 90, 0.08);
+        }
+
+        .alerta-icono {
+            display: grid;
+            width: 38px;
+            height: 38px;
+            flex: 0 0 38px;
+            place-items: center;
+            border-radius: 50%;
+            background: #dcfce7;
+            color: #15803d;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .alerta-card h2 {
+            margin: 2px 0 8px;
+            font-size: 18px;
+        }
+
+        .alerta-card p {
+            margin: 0;
+            color: #526078;
+            line-height: 1.55;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            margin-top: 24px;
+            color: #64748b;
+            font-size: 14px;
+            text-align: center;
+        }
+   
